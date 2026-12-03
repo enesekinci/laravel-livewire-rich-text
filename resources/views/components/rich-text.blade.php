@@ -11,6 +11,14 @@
     $uploadUrl = route('rich-text.upload');
 @endphp
 
+{{--
+    window.richTextEditor tanımı. Livewire @assets sayesinde sayfa başına yalnızca bir kez,
+    <head> içine ve Alpine başlamadan önce yüklenir; editör sayfaya sonradan (Livewire
+    güncellemesiyle) eklense bile betik çalışır.
+--}}
+@assets
+    @include('rich-text::components.editor-script')
+@endassets
 
 <div
     wire:ignore
