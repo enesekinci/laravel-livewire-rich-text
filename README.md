@@ -35,6 +35,8 @@ Seçenekler:
 
 Alias: `<x-admin.rich-text />`
 
+Editör betiği (`window.richTextEditor`) bileşenle birlikte otomatik yüklenir: Livewire `@assets` ile sayfa başına bir kez, `<head>` içine ve Alpine başlamadan önce. Layout’a ayrıca bir şey eklemek gerekmez; eski kurulumlardaki `@include('rich-text::components.editor-script')` satırı zararsızdır, kaldırılabilir.
+
 Layout’ta CSRF meta olmalı:
 
 ```html
